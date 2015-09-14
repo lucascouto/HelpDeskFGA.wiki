@@ -1,3 +1,5 @@
+### OBS: Esse manual teve como base do Sistema Operacional Windows
+
 Para rodar o software é necessário atender os seguintes requisitos:
 
 	- XAMPP 5.6.12 —> https://www.apachefriends.org/pt_br/index.html

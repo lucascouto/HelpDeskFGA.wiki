@@ -1,4 +1,4 @@
-Bem vindo(a) à Wiki do Software HelpDesk FGA!
+# Bem vindo(a) à Wiki do Software HelpDesk FGA!
 
 **Projeto dos Alunos Graduantes da Universidade de Brasília - UnB Gama - FGA**
 

@@ -1,1 +1,1 @@
-Welcome to the HelpDeskFGA wiki!
+Bem vindo(a) à Wiki do Software HelpDeskFGA!

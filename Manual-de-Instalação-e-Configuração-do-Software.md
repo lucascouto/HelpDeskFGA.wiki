@@ -1,4 +1,7 @@
 ![Tutorial](http://www.redeneobux.com/wp-content/uploads/2015/03/tutorial-xbmc-kodi-rede-neobux.jpg)
+
+#### Esse Tutorial visa facilitar os usuários que desejam rodar a aplicação localmente em suas máquinas pessoais. Para isso, basta seguir os seguintes passos para que se possa rodar a aplicação sem nenhum tipo de problema.
+
 ***
 ### Primeira Etapa: Esse manual teve como base o Sistema Operacional: Windows
 ***
@@ -25,4 +28,3 @@ Para rodar o software é necessário atender os seguintes requisitos:
       3) Já dentro do banco, escolha a opção "importar" no menu superior
       4) Clique em "selecionar arquivo" e escolha o script SQL "helpdesk.sql"
 ***
-

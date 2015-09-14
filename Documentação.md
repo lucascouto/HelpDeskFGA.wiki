@@ -1,8 +1,8 @@
 
-[Documento de Visão](https://docs.google.com/document/d/1jS7o3loM6-BQAL8VwI5zDY1-hKHzoo5soUnq5V0t32E/edit)
+[Documento de Visão](https://docs.google.com/document/d/1jS7o3loM6-BQAL8VwI5zDY1-hKHzoo5soUnq5V0t32E/edit?usp=sharing)
 
-[Casos de Uso](https://docs.google.com/document/d/1M2UfnbrTH6yfgwZBbzM89xygTVuzwIazTv_5SismrLM/edit)
+[Casos de Uso](https://docs.google.com/document/d/1M2UfnbrTH6yfgwZBbzM89xygTVuzwIazTv_5SismrLM/edit?usp=sharing)
 
-[Modelo de Domínio](https://docs.google.com/document/d/1g8hpAhKw0USsBMiG1LF7OQp2VAsrv-EbmtRhMaROLqs/edit)
+[Modelo de Domínio](https://docs.google.com/document/d/1g8hpAhKw0USsBMiG1LF7OQp2VAsrv-EbmtRhMaROLqs/edit?usp=sharing)
 
-[Diagramas de Sequência](https://docs.google.com/document/d/1u_82_wpPx2U6avmE6lyul-pSlX2ZjPYx6sa8Tv2aWVk/edit)
+[Diagramas de Sequência](https://docs.google.com/document/d/1u_82_wpPx2U6avmE6lyul-pSlX2ZjPYx6sa8Tv2aWVk/edit?usp=sharing)

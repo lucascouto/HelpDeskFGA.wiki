@@ -10,3 +10,9 @@
 [Diagramas de Sequência](https://docs.google.com/document/d/1u_82_wpPx2U6avmE6lyul-pSlX2ZjPYx6sa8Tv2aWVk/edit?usp=sharing)
 
 [Diagrama de Classes](https://docs.google.com/document/d/1DYEAVOeWuxYtyC9G-ElHpV5K4YmK_M1UgNtj_4ZW0WU/edit?usp=sharing)
+
+***
+_Slides das Apresentações de cada Release_:
+
+[Apresentação 01](https://docs.google.com/presentation/d/1EuDIggy5vwW8mqnG4ZPEjn6ffnqCCnGyc2B1MGL6CDc/edit?usp=sharing)
+***

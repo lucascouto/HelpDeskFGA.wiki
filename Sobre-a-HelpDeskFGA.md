@@ -2,8 +2,3 @@ Esse sistema visa agilizar (em tempo hábil) tanto no relato de problemas dos pa
 
 Em outras palavras, o sistema visa agilizar a relação Demanda-Solução dos problemas relatados dos patrimônios da FGA, de forma a agilizar e melhorar os atendimentos (demanda) e as soluções dos problemas (reparo e troca dos equipamentos com algum tipo de defeito por novos equipamentos).
 
-***
-_Slides das Apresentações de cada Release_:
-
-[Apresentação 01](https://docs.google.com/presentation/d/1EuDIggy5vwW8mqnG4ZPEjn6ffnqCCnGyc2B1MGL6CDc/edit?usp=sharing)
-***

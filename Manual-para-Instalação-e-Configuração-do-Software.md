@@ -1,4 +1,4 @@
-### OBS: Esse manual teve como base do Sistema Operacional Windows
+### OBS: Esse manual teve como base do Sistema Operacional: Windows
 
 Para rodar o software é necessário atender os seguintes requisitos:
 

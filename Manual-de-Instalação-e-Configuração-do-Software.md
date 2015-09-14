@@ -16,7 +16,7 @@ Para rodar o software é necessário atender os seguintes requisitos:
                   localhost/HelpDeskFGA/index.php
 
 ***
-### Segunda Etapa: É NECESSÁRIO instalar o Banco de Dados da Aplicação:
+### Segunda Etapa: É necessário instalar o Banco de Dados da Aplicação:
 
 ![MySql](http://2.bp.blogspot.com/-LxKSYfDLZVU/VEQj0yFvp6I/AAAAAAAAA3Y/d8puxXsy7eI/s1600/langage_mysql.png)
 

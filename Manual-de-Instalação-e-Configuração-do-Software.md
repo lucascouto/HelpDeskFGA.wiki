@@ -1,6 +1,6 @@
 ![Tutorial](http://www.redeneobux.com/wp-content/uploads/2015/03/tutorial-xbmc-kodi-rede-neobux.jpg)
 ***
-### OBS: Esse manual teve como base o Sistema Operacional: Windows
+### Primeira Etapa: Esse manual teve como base o Sistema Operacional: Windows
 ***
 Para rodar o software é necessário atender os seguintes requisitos:
 
@@ -15,9 +15,11 @@ Para rodar o software é necessário atender os seguintes requisitos:
 	5) Abra o projeto em qualquer navegador atual digitando o endereço:   
                   localhost/HelpDeskFGA/index.php
 
-É NECESSÁRIO instalar o banco de dados da aplicação:
+***
+### Segunda Etapa: É NECESSÁRIO instalar o banco de dados da aplicação:
       1) Com o XAMPP em funcionamento, acesse o PHPMyAdmin no navegador: localhost/phpmyadmin
       2) Crie um novo banco de dados chamado "helpdesk"
       3) Já dentro do banco, escolha a opção "importar" no menu superior
       4) Clique em "selecionar arquivo" e escolha o script SQL "helpdesk.sql"
+***
 

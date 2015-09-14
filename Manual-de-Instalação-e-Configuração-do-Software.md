@@ -1,3 +1,5 @@
+![XAMPP](http://cdn.enovision.net/wp-content/uploads/image172.png)
+
 ### OBS: Esse manual teve como base do Sistema Operacional: Windows
 
 Para rodar o software é necessário atender os seguintes requisitos:

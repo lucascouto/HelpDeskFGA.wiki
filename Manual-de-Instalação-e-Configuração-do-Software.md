@@ -1,7 +1,7 @@
 ![Tutorial](http://www.redeneobux.com/wp-content/uploads/2015/03/tutorial-xbmc-kodi-rede-neobux.jpg)
-
+***
 ### OBS: Esse manual teve como base do Sistema Operacional: Windows
-
+***
 Para rodar o software é necessário atender os seguintes requisitos:
 
 	1) Instalação do XAMPP 5.6.12  
@@ -14,5 +14,4 @@ Para rodar o software é necessário atender os seguintes requisitos:
 	4) Inicie o Apache e o MYSQL no painel de controle do XAMPP
 	5) Abra o projeto em qualquer navegador atual digitando o endereço:   
                   localhost/HelpDeskFGA/index.php
-
 

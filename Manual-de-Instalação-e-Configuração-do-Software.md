@@ -16,7 +16,10 @@ Para rodar o software é necessário atender os seguintes requisitos:
                   localhost/HelpDeskFGA/index.php
 
 ***
-### Segunda Etapa: É NECESSÁRIO instalar o banco de dados da aplicação:
+### Segunda Etapa: É NECESSÁRIO instalar o Banco de Dados da Aplicação:
+
+![MySql](http://2.bp.blogspot.com/-LxKSYfDLZVU/VEQj0yFvp6I/AAAAAAAAA3Y/d8puxXsy7eI/s1600/langage_mysql.png)
+
       1) Com o XAMPP em funcionamento, acesse o PHPMyAdmin no navegador: localhost/phpmyadmin
       2) Crie um novo banco de dados chamado "helpdesk"
       3) Já dentro do banco, escolha a opção "importar" no menu superior

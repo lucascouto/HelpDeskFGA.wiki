@@ -1,10 +1,16 @@
-# Bem vindo(a) à Wiki do Software HelpDesk FGA!
+# Bem vindo(a) à Wiki do Software HelpDesk FGA (02/2015)!
 
 **Projeto dos Alunos Graduantes da Universidade de Brasília - UnB Gama - FGA**
 
 ***
 
-Integrantes do Grupo:
+_Disciplina_: 
+* Desenho de Software
+
+_Professora Doutora_:
+* Milene Serrano
+
+_Integrantes do Grupo_:
 * Henrique Augusto
 * Lucas Couto
 * Tâmara Barbosa

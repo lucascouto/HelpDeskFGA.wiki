@@ -1,3 +1,4 @@
+![HelpDesk](http://www.iwiseconsulting.com/wp-content/uploads/2013/04/banner_helpdesk.jpg)
 # Bem vindo(a) à Wiki do Software HelpDesk FGA (02/2015)!
 
 **Projeto dos Alunos Graduantes da Universidade de Brasília - UnB Gama - FGA**

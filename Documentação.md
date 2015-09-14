@@ -5,4 +5,6 @@
 
 [Modelo de Domínio](https://docs.google.com/document/d/1g8hpAhKw0USsBMiG1LF7OQp2VAsrv-EbmtRhMaROLqs/edit?usp=sharing)
 
+[Contratos de Operações](https://docs.google.com/document/d/1k2q6s8GUKldqZtHD5GvjBeto0GYDWY_cHzx9J-YYv5w/edit?usp=sharing)
+
 [Diagramas de Sequência](https://docs.google.com/document/d/1u_82_wpPx2U6avmE6lyul-pSlX2ZjPYx6sa8Tv2aWVk/edit?usp=sharing)

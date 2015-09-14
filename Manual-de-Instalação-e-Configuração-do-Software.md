@@ -26,5 +26,6 @@ Para rodar o software é necessário atender os seguintes requisitos:
       1) Com o XAMPP em funcionamento, acesse o PHPMyAdmin no navegador: localhost/phpmyadmin
       2) Crie um novo banco de dados chamado "helpdesk"
       3) Já dentro do banco, escolha a opção "Importar" no menu superior
-      4) Clique em "selecionar arquivo" e escolha o script SQL "helpdesk.sql"
+      4) Clique em "selecionar arquivo" e escolha o script SQL "helpdesk.sql" (que se encontra em: C:\xampp\htdocs\HelpDeskFGA\db)
+      5) Após carregar o arquivo, clique em "Executar" para finalizar a importação do Banco de Dados
 ***

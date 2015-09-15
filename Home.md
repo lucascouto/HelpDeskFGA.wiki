@@ -9,12 +9,12 @@ _Disciplina_:
 * Desenho de Software
 
 _Professora Doutora_:
-* Milene Serrano
+* [Milene Serrano](https://github.com/mileneserrano)
 
 _Integrantes do Grupo_:
-* Henrique Augusto
-* Lucas Couto
-* Tâmara Barbosa
+* [Henrique Augusto](https://github.com/HenriqueAugusto)
+* [Lucas Couto](https://github.com/lucascouto)
+* [Tâmara Barbosa](https://github.com/tamarabarbosa)
 
 ***
 *Para acessar todo o conteúdo do projeto (artefatos e demais informações produzidas), basta clicar no tópico do canto direito (Pages -> Páginas) e nos respectivos Links para maiores detalhes.*

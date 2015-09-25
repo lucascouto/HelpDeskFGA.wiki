@@ -4,6 +4,12 @@
 
 [Documento de Visão](https://docs.google.com/document/d/1jS7o3loM6-BQAL8VwI5zDY1-hKHzoo5soUnq5V0t32E/edit?usp=sharing)
 
+[Regras de Negócio]() _(Pendente)_
+
+[Especificação Suplementar]() _(Retirar da Visão)_
+
+[Documento de Arquitetura]() _(Pendente)_
+
 [Casos de Uso](https://docs.google.com/document/d/1M2UfnbrTH6yfgwZBbzM89xygTVuzwIazTv_5SismrLM/edit?usp=sharing)
 
 [Modelo de Domínio](https://docs.google.com/document/d/1g8hpAhKw0USsBMiG1LF7OQp2VAsrv-EbmtRhMaROLqs/edit?usp=sharing)

@@ -1,6 +1,6 @@
 ![Documentação](http://files.caringforyourhome.com/200000141-e9f2eebe64/21_11_2012__10_39_28___foto_2.jpg)
 ***
-### Lista de Artefatos Produzidos
+### Lista de Artefatos Produzidos, Mudados e Evoluídos
 
 [Documento de Visão](https://docs.google.com/document/d/1jS7o3loM6-BQAL8VwI5zDY1-hKHzoo5soUnq5V0t32E/edit?usp=sharing)
 

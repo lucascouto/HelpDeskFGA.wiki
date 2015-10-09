@@ -4,7 +4,7 @@
 
 [Documento de Visão](https://docs.google.com/document/d/1jS7o3loM6-BQAL8VwI5zDY1-hKHzoo5soUnq5V0t32E/edit?usp=sharing)
 
-[Regras de Negócio]() _(Pendente)_
+[Regras de Negócio](https://docs.google.com/document/d/16fCunRprJuOrDQXpQty3DLsIj27vage858fJZWPOIFA/edit?usp=sharing) 
 
 [Especificação Suplementar]() _(Retirar da Visão)_
 

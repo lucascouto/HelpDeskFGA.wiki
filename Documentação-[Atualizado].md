@@ -24,4 +24,6 @@
 ### Slides das Apresentações de cada Release:
 
 [Apresentação 01](https://docs.google.com/presentation/d/1EuDIggy5vwW8mqnG4ZPEjn6ffnqCCnGyc2B1MGL6CDc/edit?usp=sharing)
+
+[Apresentação 02](https://docs.google.com/presentation/d/1ABYMKVen-nG7M-5aS9wTlOUY19htJ8TC8BU80loHwuQ/edit?usp=sharing)
 ***

@@ -16,7 +16,7 @@ Para rodar o software é necessário atender os seguintes requisitos:
 	3) Mova a pasta do projeto (HelpDeskFGA) para a seguinte pasta: C:\XAMPP\htdocs
 	4) Inicie o Apache e o MYSQL no painel de controle do XAMPP
 	5) Abra o projeto em qualquer navegador atual digitando o endereço:   
-                  localhost/HelpDeskFGA/index.php
+                  localhost/HelpDeskFGA/
 
 ***
 ### Segunda Etapa: É necessário instalar o Banco de Dados da Aplicação

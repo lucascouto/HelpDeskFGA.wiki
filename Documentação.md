@@ -6,7 +6,7 @@
 
 [Regras de Negócio](https://docs.google.com/document/d/16fCunRprJuOrDQXpQty3DLsIj27vage858fJZWPOIFA/edit?usp=sharing) 
 
-[Especificação Suplementar]() _(Retirar da Visão)_
+[Especificação Suplementar](https://docs.google.com/document/d/10H0zv4aAbbRi8ardgpd2Iu47QD7rslZ2xvWoX-9oizk/edit?usp=sharing) 
 
 [Documento de Arquitetura]() _(Pendente)_
 

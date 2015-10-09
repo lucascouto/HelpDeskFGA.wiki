@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/lucascouto/HelpDeskFGA/login/imagens/logo_helpdesk.png)
+![](https://sysviewer.com.br/wp-content/uploads/2015/07/helpdesk-shutterstock_153379889.jpg)

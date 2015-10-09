@@ -8,7 +8,7 @@
 
 [Especificação Suplementar](https://docs.google.com/document/d/10H0zv4aAbbRi8ardgpd2Iu47QD7rslZ2xvWoX-9oizk/edit?usp=sharing) 
 
-[Documento de Arquitetura]() _(Pendente)_
+[Documento de Arquitetura](https://docs.google.com/document/d/1ktlfcJTDuUe99uZCj_q8yW2S_2Ek6q_F0HwvdedM9kc/edit?usp=sharing)
 
 [Casos de Uso](https://docs.google.com/document/d/1M2UfnbrTH6yfgwZBbzM89xygTVuzwIazTv_5SismrLM/edit?usp=sharing)
 

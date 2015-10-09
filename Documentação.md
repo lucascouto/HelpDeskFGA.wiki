@@ -4,7 +4,7 @@
 
 [Documento de Visão](https://docs.google.com/document/d/1jS7o3loM6-BQAL8VwI5zDY1-hKHzoo5soUnq5V0t32E/edit?usp=sharing)
 
-[Regras de Negócio](https://docs.google.com/document/d/16fCunRprJuOrDQXpQty3DLsIj27vage858fJZWPOIFA/edit?usp=sharing) 
+[Regras de Negócio](https://docs.google.com/document/d/16fCunRprJuOrDQXpQty3DLsIj27vage858fJZWPOIFA/edit?usp=sharing) _Criado_
 
 [Especificação Suplementar](https://docs.google.com/document/d/10H0zv4aAbbRi8ardgpd2Iu47QD7rslZ2xvWoX-9oizk/edit?usp=sharing) 
 

@@ -29,3 +29,14 @@ Para rodar o software é necessário atender os seguintes requisitos:
       4) Clique em "selecionar arquivo" e escolha o script SQL "helpdesk.sql" (que se encontra em: C:\xampp\htdocs\HelpDeskFGA\db)
       5) Após carregar o arquivo, clique em "Executar" para finalizar a importação do Banco de Dados
 ***
+### Terceira e Última Etapa: É necessário atualizar o Banco de Dados da Aplicação
+      1) Como o Projeto "HelpDesk FGA" chegou no fim do seu ciclo de vida de desenvolvimento, é necessário deletar a base de dados antiga e atualizar com a nova base de dados nova da aplicação
+      2) Para isso, primeiramente, inicie o Apache e o MYSQL no painel de controle do XAMPP
+      3) Com o XAMPP ligado, acesse o PHPMyAdmin no navegador com o seguinte endereço: localhost/phpmyadmin
+      4) Clique em cima da tabela do banco de dados chamado "helpesk" e clique na aba "Operações"
+      5) No campo "Remover a Base de Dados", clique no link "Apagar a Base de Dados (DROP) e clique em "OK"
+      6) Feito isso, crie novamente o banco de dados (com a base atualizada) chamado "helpdesk"
+      7) Já dentro do banco, escolha a opção "Importar" no menu superior
+      8) Clique em "selecionar arquivo" e escolha o script SQL "helpdesk.sql" (que se encontra em: C:\xampp\htdocs\HelpDeskFGA\db)
+      9) Após carregar o arquivo, clique em "Executar" para finalizar a importação do Banco de Dados
+      7) Pronto, sua aplicação foi atualizada com sucesso!

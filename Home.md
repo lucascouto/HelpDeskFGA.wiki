@@ -1,7 +1,7 @@
 ![HelpDesk](http://i.imgur.com/cHv6UM3.png)
 ***
 # Bem vindo(a) à Wiki do Software HelpDesk FGA (02/2015)!
-**Projeto dos Alunos Graduantes da Universidade de Brasília - UnB Gama - FGA**
+**Projeto dos Alunos Graduandos da Universidade de Brasília - UnB Gama - FGA**
 
 ***
 

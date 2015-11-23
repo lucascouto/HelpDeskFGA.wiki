@@ -21,6 +21,7 @@
 [Diagrama de Classes (Com Padrões GRAPS + OO)](https://docs.google.com/document/d/1DYEAVOeWuxYtyC9G-ElHpV5K4YmK_M1UgNtj_4ZW0WU/edit?usp=sharing)
 
 #### Conteúdo Extra
+![GPA](https://docs.google.com/document/d/16L6kkj03L2ec0Rky8S6qRIjV5wmmAYIsP0uwTQvLMOE/edit?usp=sharing)
 
 ***
 ### Slides das Apresentações de cada Release:

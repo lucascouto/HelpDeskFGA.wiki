@@ -2,23 +2,23 @@
 ***
 ### Lista de Artefatos do Projeto [Iteração/Entrega Final]
 
-[Documento de Visão](https://docs.google.com/document/d/1jS7o3loM6-BQAL8VwI5zDY1-hKHzoo5soUnq5V0t32E/edit?usp=sharing)
-
-[Regras de Negócio](https://docs.google.com/document/d/16fCunRprJuOrDQXpQty3DLsIj27vage858fJZWPOIFA/edit?usp=sharing) 
-
-[Especificação Suplementar](https://docs.google.com/document/d/10H0zv4aAbbRi8ardgpd2Iu47QD7rslZ2xvWoX-9oizk/edit?usp=sharing) 
-
-[Documento de Arquitetura](https://docs.google.com/document/d/1ktlfcJTDuUe99uZCj_q8yW2S_2Ek6q_F0HwvdedM9kc/edit?usp=sharing)
-
 [Casos de Uso](https://docs.google.com/document/d/1M2UfnbrTH6yfgwZBbzM89xygTVuzwIazTv_5SismrLM/edit?usp=sharing)
-
-[Modelo de Domínio](https://docs.google.com/document/d/1g8hpAhKw0USsBMiG1LF7OQp2VAsrv-EbmtRhMaROLqs/edit?usp=sharing)
 
 [Contratos de Operações](https://docs.google.com/document/d/1k2q6s8GUKldqZtHD5GvjBeto0GYDWY_cHzx9J-YYv5w/edit?usp=sharing)
 
+[Diagrama de Classes](https://docs.google.com/document/d/1DYEAVOeWuxYtyC9G-ElHpV5K4YmK_M1UgNtj_4ZW0WU/edit?usp=sharing)
+
 [Diagramas de Sequência](https://docs.google.com/document/d/1u_82_wpPx2U6avmE6lyul-pSlX2ZjPYx6sa8Tv2aWVk/edit?usp=sharing)
 
-[Diagrama de Classes (Com Padrões GRAPS + OO)](https://docs.google.com/document/d/1DYEAVOeWuxYtyC9G-ElHpV5K4YmK_M1UgNtj_4ZW0WU/edit?usp=sharing)
+[Documento de Arquitetura](https://docs.google.com/document/d/1ktlfcJTDuUe99uZCj_q8yW2S_2Ek6q_F0HwvdedM9kc/edit?usp=sharing)
+
+[Documento de Visão](https://docs.google.com/document/d/1jS7o3loM6-BQAL8VwI5zDY1-hKHzoo5soUnq5V0t32E/edit?usp=sharing)
+
+[Especificação Suplementar](https://docs.google.com/document/d/10H0zv4aAbbRi8ardgpd2Iu47QD7rslZ2xvWoX-9oizk/edit?usp=sharing) 
+
+[Modelo de Domínio](https://docs.google.com/document/d/1g8hpAhKw0USsBMiG1LF7OQp2VAsrv-EbmtRhMaROLqs/edit?usp=sharing)
+
+[Regras de Negócio](https://docs.google.com/document/d/16fCunRprJuOrDQXpQty3DLsIj27vage858fJZWPOIFA/edit?usp=sharing) 
 
 #### Padrões de Projeto
 [Padrões GRASP](https://docs.google.com/document/d/1lWqJjyuc52LlJ_5tqRMf_G9ALboQW2PEn1CQ1b1WRng/edit?usp=sharing)

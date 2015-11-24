@@ -1,6 +1,6 @@
 ![Documentação](http://files.caringforyourhome.com/200000141-e9f2eebe64/21_11_2012__10_39_28___foto_2.jpg)
 ***
-### Lista de Artefatos do Projeto [Iteração/Entrega Final]
+### Lista de Artefatos do Projeto da Entrega Final [Inclui Padrões de Projeto e Conteúdo Extra]
 
 [Casos de Uso](https://docs.google.com/document/d/1M2UfnbrTH6yfgwZBbzM89xygTVuzwIazTv_5SismrLM/edit?usp=sharing)
 
@@ -20,7 +20,7 @@
 
 [Regras de Negócio](https://docs.google.com/document/d/16fCunRprJuOrDQXpQty3DLsIj27vage858fJZWPOIFA/edit?usp=sharing) 
 
-#### Padrões de Projeto
+#### Padrões de Projeto "HelpDesk FGA"
 [Padrões GRASP](https://docs.google.com/document/d/1lWqJjyuc52LlJ_5tqRMf_G9ALboQW2PEn1CQ1b1WRng/edit?usp=sharing)
 
 #### Conteúdo Extra

@@ -1,6 +1,6 @@
 ![HelpDesk](http://i.imgur.com/cHv6UM3.png)
 ***
-# OBS: Wiki Atualiza em 23/11/2015. Favor olhar as Pages (Páginas) ao lado escritas com [ATUALIZADO]
+# OBS: Wiki Atualizada em 23/11/2015. Favor olhar as Pages (Páginas) ao lado escritas com [ATUALIZADO]
 # Bem vindo(a) à Wiki do Software HelpDesk FGA (02/2015)!
 **Projeto dos Alunos Graduandos da Universidade de Brasília - UnB Gama - FGA**
 

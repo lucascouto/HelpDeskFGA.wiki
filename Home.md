@@ -2,8 +2,8 @@
 ***
 # Bem vindo(a) à Wiki do Software HelpDesk FGA (02/2015)!
 **Projeto dos Alunos Graduandos da Universidade de Brasília - UnB Gama - FGA**
-# OBS: Wiki Atualizada em 23/11/2015. Favor olhar as Pages (Páginas) ao lado escritas com [ATUALIZADO]
-# É recomendado olhar as atualizações de cada artefato e também do Manual (Tópico 3 - referente a atualização da base de dados do sistema)
+### OBS: Wiki Atualizada em 23/11/2015. Favor olhar as Pages (Páginas) ao lado escritas com [ATUALIZADO]
+### É recomendado olhar as atualizações de cada artefato e também do Manual (Tópico 3 - referente a atualização da base de dados do sistema)
 
 
 ***

@@ -1,6 +1,6 @@
 ![Documentação](http://files.caringforyourhome.com/200000141-e9f2eebe64/21_11_2012__10_39_28___foto_2.jpg)
 ***
-### Lista de Artefatos Atualizados do Projeto da Entrega Final (23/11/2015)
+### Lista de Artefatos do Projeto da Entrega Final (23/11/2015)
 
 [Casos de Uso](https://docs.google.com/document/d/1M2UfnbrTH6yfgwZBbzM89xygTVuzwIazTv_5SismrLM/edit?usp=sharing)
 

@@ -23,6 +23,8 @@
 #### Padrões de Projeto "HelpDesk FGA"
 [Padrões GRASP](https://docs.google.com/document/d/1lWqJjyuc52LlJ_5tqRMf_G9ALboQW2PEn1CQ1b1WRng/edit?usp=sharing)
 
+[Padrões GoF](https://docs.google.com/document/d/1ajwlTnzoTHCgt-yiiTIfhh1XMIjUM_zmhdNLi0aWylg/edit?usp=sharing)
+
 #### Conteúdo Extra
 [Análise de Qualidade do Código - Métrica GPA](https://docs.google.com/document/d/16L6kkj03L2ec0Rky8S6qRIjV5wmmAYIsP0uwTQvLMOE/edit?usp=sharing)
 
